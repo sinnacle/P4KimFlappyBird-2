@@ -1,2 +1,2 @@
-# P4KimFlappyBird-2
+# P4KimFlappyBird2
 Creating a repo for my project
